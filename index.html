@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="湖区漫步—匈牙利、斯洛文尼亚、克罗地亚、奥地利十一日行程单" />
+  <title>湖区漫步｜匈奥巴尔干 11 日畅享之旅</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="hero">
+    <div class="wrap" style="padding-bottom: 0;">
+      <span class="hero-badge">Hungary · Slovenia · Croatia · Austria</span>
+      <h1>湖区漫步—匈牙利奥地利 + 巴尔干 11 日畅享之旅</h1>
+      <p class="hero-sub">布达佩斯进、维也纳出，串联巴拉顿湖、十六湖、布莱德湖与维也纳经典，四星酒店与特色温泉住宿。</p>
+      <div class="meta-row" role="list">
+        <span><strong>参考出发</strong> 9 月 3 日（周一）</span>
+        <span><strong>行程天数</strong> 11 天</span>
+        <span><strong>文件号</strong> 1177831</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    
+    <section id="flights" aria-labelledby="flights-h">
+      <h2 id="flights-h">国际段航班（参考）</h2>
+      <p class="lead">以下为行程单中的芬兰航空转机示例，实际以出团通知为准。</p>
+      <div class="flight-block">
+        <strong>去程</strong> 北京 — 赫尔辛基 — 布达佩斯<br />
+        <code>AY086</code> 10:55–14:15 &nbsp;·&nbsp; <code>AY1255</code> 16:45–18:05
+      </div>
+      <div class="flight-block" style="margin-top: 0.75rem">
+        <strong>返程</strong> 维也纳 — 赫尔辛基 — 北京<br />
+        <code>AY1472</code> 11:15–14:40 &nbsp;·&nbsp; <code>AY085</code> 18:20–次日 06:55
+      </div>
+    </section>
+
+    <section id="map-section" aria-labelledby="map-h">
+      <h2 id="map-h">行程路线图</h2>
+      <p class="lead">互动地图展示了本次旅行的经典湖区与名城停留点（点击坐标可查看浏览概要）。</p>
+      <div id="map"></div>
+    </section>
+
+    <section id="itinerary" aria-labelledby="itinerary-h">
+      <h2 id="itinerary-h">每日行程</h2>
+      <p class="lead">以下按原行程单整理；景点标注 * 者为入内或含门票项目，以当地安排为准。</p>
+
+      <div class="days">
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 01 天</div>
+            <div class="date">09 / 03</div>
+            <div class="wk">周一</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">北京 ✈ 赫尔辛基 ✈ 布达佩斯</div>
+            <h3>抵达布达佩斯</h3>
+            <p>首都机场集合，乘芬兰航空经赫尔辛基转机飞往匈牙利首都布达佩斯，抵达后入住酒店，调整时差。</p>
+            <div class="day-tags">
+              <span class="tag trans">飞机、汽车</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 02 天</div>
+            <div class="date">09 / 04</div>
+            <div class="wk">周二</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">布达佩斯</div>
+            <h3>英雄广场与多瑙河畔名城风光</h3>
+            <p>游览英雄广场、千年纪念碑、伊丽莎白桥、国会大厦（外观）；入内渔人城堡*、马加什教堂*（不少于 20 分钟），俯瞰全城。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·中式 / 晚·中式</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 03 天</div>
+            <div class="date">09 / 05</div>
+            <div class="wk">周三</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">布达佩斯 🚌 巴拉顿湖 🚌 黑维兹</div>
+            <h3>中欧最大淡水湖区与温泉湖</h3>
+            <p>前往中西欧最大的淡水湖区—巴拉顿湖区游览；之后前往著名温泉疗养地黑维兹，体验世界知名的生物活力自然温泉湖*（公共浴场，自备泳衣）。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·中式 / 晚·中式</span>
+              <span class="tag trans">汽车（约 120 km）</span>
+              <span class="tag stay">温泉特色酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 04 天</div>
+            <div class="date">09 / 06</div>
+            <div class="wk">周四</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">黑维兹 🚌 萨格勒布</div>
+            <h3>克罗地亚首都</h3>
+            <p>市区观光：耶拉契奇广场、圣史蒂芬大教堂（外观）、多拉克市场、石门、国会大厦、圣马可教堂等，感受奥匈时期城市风貌。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·中式 / 晚·中式</span>
+              <span class="tag trans">汽车（约 195 km）</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 05 天</div>
+            <div class="date">09 / 07</div>
+            <div class="wk">周五</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">萨格勒布 🚌 普利特维采湖群国家公园 🚌 欧洲小镇</div>
+            <h3>十六湖世界遗产</h3>
+            <p>入内普利特维采湖群国家公园*，游览由 16 个天然湖泊和石灰岩峡谷组成的「欧洲九寨沟」（世界遗产）。夜宿湖区附近小镇。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·西式 / 晚·西式</span>
+              <span class="tag trans">汽车</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 06 天</div>
+            <div class="date">09 / 08</div>
+            <div class="wk">周六</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">欧洲小镇 🚌 里耶卡 🚌 罗维尼</div>
+            <h3>亚得里亚海滨</h3>
+            <p>乘车游览里耶卡海滨与山城风光；前往度假名城罗维尼，老城色彩斑斓，充满浓郁的意大利风情与油画般的景致。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·中式 / 晚·中式</span>
+              <span class="tag trans">汽车（约 168+90 km）</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 07 天</div>
+            <div class="date">09 / 09</div>
+            <div class="wk">周日</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">罗维尼 🚌 波斯托伊纳溶洞 🚌 卢布尔雅那</div>
+            <h3>喀斯特溶洞与斯洛文尼亚首都</h3>
+            <p>游览波斯托伊纳溶洞*（不少于 120 分钟），赏喀斯特地貌奇观；前往卢布尔雅那（不少于 60 分钟）：观龙桥、城市广场、市政厅、共和国广场。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·西式套餐 / 晚·中式</span>
+              <span class="tag trans">汽车（约 72+250 km）</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 08 天</div>
+            <div class="date">09 / 10</div>
+            <div class="wk">周一</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">卢布尔雅那 🚌 布莱德湖 🚌 格拉茨</div>
+            <h3>布莱德湖与格拉茨老城</h3>
+            <p>前往布莱德湖*（不少于 60 分钟）：乘传统小船*登湖心岛；入内峭壁上的布莱德城堡*（不少于 20 分钟）。赴奥地利格拉茨，漫步世界文化遗产老城。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·自理 / 晚·中式</span>
+              <span class="tag trans">汽车（约 60+220 km）</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 09 天</div>
+            <div class="date">09 / 11</div>
+            <div class="wk">周二</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">格拉茨 🚌 维也纳</div>
+            <h3>音乐之都维也纳</h3>
+            <p>入内童话般的夏日寝宫—美泉宫*（不少于 60 分钟）；外观金色大厅、议会大厦、玛丽亚·特雷西娅广场、霍夫堡皇宫、斯特劳斯公园等。享用当地特色炸猪排餐。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店 / 午·特色猪排餐 / 晚·中式</span>
+              <span class="tag trans">汽车（约 300 km）</span>
+              <span class="tag stay">四星酒店</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 10 天</div>
+            <div class="date">09 / 12</div>
+            <div class="wk">周三</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">维也纳 ✈ 赫尔辛基 ✈ 北京</div>
+            <h3>返程</h3>
+            <p>享受维也纳美妙时光，根据航班时间前往机场，经赫尔辛基转机返回北京。</p>
+            <div class="day-tags">
+              <span class="tag meals">早·酒店</span>
+              <span class="tag trans">汽车、飞机</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-num">
+            <div class="d">第 11 天</div>
+            <div class="date">09 / 13</div>
+            <div class="wk">周四</div>
+          </div>
+          <div class="day-body">
+            <div class="day-route">北京</div>
+            <h3>抵达首都机场</h3>
+            <p>上午抵达，按领队指引交回护照和登机牌办理销签；部分客人可能被通知赴使馆面试销签，请以通知为准。</p>
+            <div class="day-tags">
+              <span class="tag trans">—</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" aria-labelledby="highlights-h">
+      <h2 id="highlights-h">湖区与线路亮点</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>巴拉顿湖（匈牙利）</h3>
+          <p>风和日丽时碧波荡漾、白帆点点，宛若动人的湖滨画卷，中西欧最大的淡水湖。</p>
+        </div>
+        <div class="card">
+          <h3>普利特维采十六湖（克罗地亚）</h3>
+          <p>十六座湖泊与石灰华地貌，湖水色泽独特，树木结钙奇观，常被称为「欧洲九寨沟」。</p>
+        </div>
+        <div class="card">
+          <h3>布莱德湖（斯洛文尼亚）</h3>
+          <p>阿尔卑斯融雪注入的「冰湖」，明镜般的湖面、湖心岛与峭壁上的布莱德城堡构成梦幻奇镜。</p>
+        </div>
+        <div class="card">
+          <h3>维也纳（奥地利）</h3>
+          <p>入内绝代风华的美泉宫，品尝金黄酥脆的炸猪排特色餐，漫步音乐之都的历史街区与皇家足迹。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>行程内容整理自原始行程单，仅供展示与备忘；实际出行日期、航班、酒店及景点以旅行社最新确认为准。</p>
+    </div>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    // Initialize map
+    const map = L.map('map', { scrollWheelZoom: false }).setView([46.5, 16.0], 6);
+
+    // Add OpenStreetMap tiles
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    // Locations from the itinerary
+    const locations = [
+      { name: "布达佩斯", coords: [47.4979, 19.0402], desc: "匈牙利首都，游览英雄广场、渔人城堡与马加什教堂。" },
+      { name: "巴拉顿湖", coords: [46.8833, 17.8833], desc: "匈牙利海，中欧最大淡水湖区。" },
+      { name: "黑维兹", coords: [46.7900, 17.1800], desc: "拥有世界知名的生物活力自然温泉湖。" },
+      { name: "萨格勒布", coords: [45.8150, 15.9819], desc: "克罗地亚首都，感受中欧历史名城风貌。" },
+      { name: "十六湖国家公园", coords: [44.8654, 15.5820], desc: "欧洲九寨沟，赏石灰岩地貌与瀑布群。" },
+      { name: "里耶卡", coords: [45.3271, 14.4422], desc: "亚得里亚海滨第三大城市，依山傍水。" },
+      { name: "罗维尼", coords: [45.0812, 13.6387], desc: "浓郁意大利风情的度假海滨名城。" },
+      { name: "波斯托伊纳溶洞", coords: [45.7830, 14.2039], desc: "欧洲第二大溶洞，喀斯特地形瑰宝。" },
+      { name: "卢布尔雅那", coords: [46.0569, 14.5058], desc: "斯洛文尼亚首都，袖珍而美丽的大都会。" },
+      { name: "布莱德湖", coords: [46.3625, 14.0936], desc: "冰湖奇境，乘船游湖心岛，登布莱德城堡。" },
+      { name: "格拉茨", coords: [47.0707, 15.4395], desc: "奥地利第二大城市，漫步世界文化遗产老城。" },
+      { name: "维也纳", coords: [48.2082, 16.3738], desc: "音乐之都，游览美泉宫并品尝特色炸猪排。" }
+    ];
+
+    // Add markers and create polyline coords
+    const routeCoords = [];
+    locations.forEach((loc, index) => {
+      routeCoords.push(loc.coords);
+      
+      const marker = L.marker(loc.coords).addTo(map);
+      marker.bindPopup(`
+        <h4>${index + 1}. ${loc.name}</h4>
+        <p>${loc.desc}</p>
+      `);
+    });
+
+    // Draw route line
+    const routeLine = L.polyline(routeCoords, {
+      color: '#0077b6',
+      weight: 3,
+      opacity: 0.7,
+      dashArray: '8, 8',
+      lineJoin: 'round'
+    }).addTo(map);
+
+    // Fit map bounds to the route
+    map.fitBounds(routeLine.getBounds(), { padding: [30, 30] });
+  </script>
+</body>
+</html>
